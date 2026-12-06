@@ -1,0 +1,13 @@
+{
+  "name": "founder-video-animation-kit",
+  "owner": { "name": "Ben Reed" },
+  "metadata": { "description": "A Claude skill from the RevyOps launch: the design system and animation method behind founder-led explainer videos." },
+  "plugins": [
+    {
+      "name": "explainer-video-system",
+      "source": "./",
+      "description": "Plan, build and lock an animation system for talking-head explainer videos, then fill it in for every video.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Lessons learned (mistakes we made and fixed)
+
+- **Stand-in faces.** A generic photo in the bubble looks fake the moment the real footage appears. Always cut the bubble from the A-roll.
+- **Chin cut off.** Bubble crops cut at the chin or forehead look amateur. Zoom so the whole head fits with a little room; check a still before rendering.
+- **Cartoons and illustrated people** read as childish next to a real presenter. Use the real person; keep graphics abstract (particles, glass, light).
+- **Dark panels over light footage** are hard to read and look pasted on. Use frosted white cards on the empty side of the frame.
+- **Light-mode particles** look like dust on the lens. Keep light mode clean; particles only as motion, never as ambience.
+- **Grid too faint.** If a background effect can't be seen, it isn't worth the render time. Make it visible but slow.
+- **List items popping on** feels cheap. Ease them in (fade + rise + blur → sharp, grey → colour).
+- **Scan lines that park** at the bottom look like a glitch. Fade the line out over the last 10% of the sweep.
+- **Two-line captions and full-gradient lines** are hard to read. One line, ≤ 6 words, only the spoken word highlighted, then plain. Don't leave "key words" highlighted after they're spoken either.
+- **Boxy pixels.** Particle grids sampled on an even lattice look blocky. Jitter targets slightly, use fine round dots, and focus the final text in from a blur.
+- **Lingering particles** after a transition read as a bug. Particles only at the leading edge; none left on the next shot.
+- **Slide-push residue.** The outgoing card must fade fully; edge-particle effects leave visible lines.
+- **Labels far from their content.** Pre-title, title and cards must read as one unit; don't float a heading far above its items or run a connector line across the tops of cards.
+- **Source tags on the horizon** look lost. Sit them directly under the claim.
+- **Tiny name tags.** On a 1080p frame the name needs ~80+ px and the title line ~45 px.
+- **Typed brand names** instead of logos look off-brand. Use logo files everywhere a company name appears on screen.
+- **Placeholder stats** sneak into finals. Label them EXAMPLE DATA while drafting and replace them before release.
+- **Web fonts at render time.** A sandbox without internet silently swaps fonts. Bundle the font files.
+- **Rebuilding from scratch** every video drifts the design. Lock templates, fill content, verify against goldens.
+- **Templates placed, not designed.** A first full-video attempt used one generic card 17 times, left sample content in transitions, showed empty dark screens, flashed text for under 2 s, and never gave the core idea a hero moment. Fixes: a written brief, a phrase-anchored visual plan, the "most specific element wins" rule, readability timing in code, reviewer agents at every gate, and a storyboard before any render.
+- **Transitions to nowhere.** A transition that doesn't join two real scenes leaves an empty screen. Require it to be joined on both sides.

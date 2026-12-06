@@ -1,0 +1,20 @@
+{
+  "_about": "Planning template. Times are seconds in the A-roll. Anything not covered by a shot shows the presenter full frame.",
+  "aroll": "aroll.mp4",
+  "out": "final.mp4",
+  "captions": "words.json",
+  "face": {"x": 960, "y": 430, "k": 0.38},
+  "music": {"file": "music.mp3", "gain_db": -22},
+  "numbers": [
+    {"value": "", "claim": "", "source": "", "used_at": 0}
+  ],
+  "chapters": [
+    {"start": 0, "title": "Intro"}
+  ],
+  "shots": [
+    {"start": 0.0, "end": 5.0, "scene": "hook", "content": {"html": {}, "text": {}, "data": {}}, "why": "opening promise"},
+    {"start": 5.0, "end": 10.0, "scene": "into_footage", "why": "hand over to the presenter"},
+    {"start": 10.5, "end": 15.5, "scene": "name_tag", "why": "first full-frame appearance"},
+    {"start": 0, "end": 0, "scene": "end_screen", "why": "last 5-20 s"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "explainer-video-system",
+  "version": "1.0.0",
+  "description": "The design system and animation method behind founder-led explainer videos: brand tokens, the element set, the render pipeline, the gated review process, pacing rules and the QA checklist.",
+  "author": { "name": "Ben Reed" },
+  "homepage": "https://revyops.com",
+  "license": "MIT"
+}
